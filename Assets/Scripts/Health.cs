@@ -3,7 +3,7 @@ using UnityEngine.Events;
 
 public class Health : MonoBehaviour
 {
-    [SerializeField] private int health;
+    public int health;
     public UnityEvent onDeath;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -17,10 +17,12 @@ public class Health : MonoBehaviour
         
     }
 
-    void takeDamage(int damage)
+    public void takeDamage(int damage) 
     {
         health -= damage;
-        
+        Debug.Log("Damage Taken:  " + damage);
+
+
         if (health <= 0)
         {
             onDeath.Invoke();

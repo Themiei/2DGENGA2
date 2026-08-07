@@ -65,6 +65,7 @@ public class CharacterController : MonoBehaviour
 
     void FixedUpdate()
     {
+    
         Collider2D collider = Physics2D.OverlapBox(groundChecker.transform.position, groundCheckSize, 0f, groundLayer);
         isGrounded = (collider != null);
         animator.SetBool("IsGrounded", isGrounded);

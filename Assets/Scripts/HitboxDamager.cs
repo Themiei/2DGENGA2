@@ -9,9 +9,12 @@ public class HitboxDamager : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if(other.gameObject.layer == damaged)
-        {
+        if (((1 << other.gameObject.layer) & damaged.value) != 0)
+        {   
             dmgTaken.Invoke(damage);
+            Debug.Log("Hit Registered");
+            Health hp = other.gameObject.GetComponent<Health>();
+            hp.takeDamage(damage);
         }
     }
 }
