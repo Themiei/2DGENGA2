@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b1df10abf501c4fbf9f26575eb2bc2, type: 3}
+  m_Name: Sing
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttackData
+  attackName: BossSing
+  clip: {fileID: 7400000, guid: edd67c21816e6e14aa3694914cc6c0ac, type: 2}
+  cancelInto: []
+  motionInputs: {fileID: 0}
+  damage: 0
+  knockback: {x: 0, y: 0}
+  hitstunDuration: 0
+  blockstunDuration: 0
+  offset: {x: 0, y: 0}
+  size: {x: 0, y: 0}
+  projectilePrefab: {fileID: 7029066667368846908, guid: 2a9559eb55686e5488d80e9878d4bde0, type: 3}
+  projectileSpeed: 10
+  spawnPattern:
+  - offset: {x: 0, y: 0}
+    angleOffset: 0
+    delaySeconds: 0
+  - offset: {x: 0, y: 0}
+    angleOffset: 0
+    delaySeconds: 0
+  - offset: {x: 0, y: 0.5}
+    angleOffset: 0
+    delaySeconds: 0
+  - offset: {x: 0, y: 1}
+    angleOffset: 0
+    delaySeconds: 0

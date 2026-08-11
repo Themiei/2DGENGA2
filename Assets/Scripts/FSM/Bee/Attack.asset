@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c25f3161878900f488783bdae1221f24, type: 3}
+  m_Name: Attack
+  m_EditorClassIdentifier: Assembly-CSharp::State
+  initializeActions:
+  - {fileID: 11400000, guid: 3c6d5739cc87c184a9888e66a32c5daf, type: 2}
+  - {fileID: 11400000, guid: ebe25cc6b6de3a0438eb6dcecc8fda4d, type: 2}
+  executeActions: []
+  endActions: []
+  transitions:
+  - decision: {fileID: 11400000, guid: 5caca97b890810644a3fbad0ec66a972, type: 2}
+    trueState: {fileID: 11400000, guid: ee3dd22250f7816478b4ced5bb376439, type: 2}
+    falseState: {fileID: 11400000, guid: 5907693a2ba9cd64ea9aa97557a9ad8f, type: 2}
+  - decision: {fileID: 11400000, guid: e20dd90225d65eb4dbdd2bda823139cb, type: 2}
+    trueState: {fileID: 11400000, guid: 5907693a2ba9cd64ea9aa97557a9ad8f, type: 2}
+    falseState: {fileID: 11400000, guid: 98b590129a23bdc4588da01dfc7a791c, type: 2}
+  - decision: {fileID: 11400000, guid: 5deecc876bf07374bb4b8a0d9988d35e, type: 2}
+    trueState: {fileID: 11400000, guid: 98b590129a23bdc4588da01dfc7a791c, type: 2}
+    falseState: {fileID: 11400000, guid: 5907693a2ba9cd64ea9aa97557a9ad8f, type: 2}

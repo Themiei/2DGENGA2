@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "AttackData", menuName = "Combat/AttackData")]
@@ -11,7 +12,9 @@ public class AttackData : ScriptableObject
     public AnimationClip clip;
 
     [Header("Combo")]
-    public AttackData[] cancelInto; 
+    public AttackData[] cancelInto;
+    public MotionInputData motionInputs;
+
 
     [Header("Damage")]
     public int damage;

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b73ed12b8e2fc6a47a40c1dc9e62d00b, type: 3}
+  m_Name: HealHP
+  m_EditorClassIdentifier: Assembly-CSharp::HealHP
+  itemName: Snail
+  icon: {fileID: 7160429211405778527, guid: 0a90e375999395847a179ac03b408615, type: 3}
+  description: Snail Heals 40 HP
+  stackable: 1
+  maxStackSize: 99
+  strength: 1

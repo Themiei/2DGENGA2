@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b1df10abf501c4fbf9f26575eb2bc2, type: 3}
+  m_Name: BeeAttack
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttackData
+  attackName: Attack_Clip
+  clip: {fileID: 7400000, guid: 896c1cfd6dcc6214587ed8bcd2ea6810, type: 2}
+  cancelInto: []
+  motionInputs: {fileID: 0}
+  damage: 30
+  knockback: {x: 0, y: 0}
+  hitstunDuration: 0
+  blockstunDuration: 0
+  offset: {x: 0, y: 0}
+  size: {x: 0, y: 0}
+  projectilePrefab: {fileID: 3998461308424415831, guid: fa033680bb5062447be004f54e1af823, type: 3}
+  projectileSpeed: 10
+  spawnPattern:
+  - offset: {x: 0, y: 0}
+    angleOffset: 0
+    delaySeconds: 0
+  - offset: {x: 0, y: 0}
+    angleOffset: 45
+    delaySeconds: 0.05
+  - offset: {x: 0, y: 0}
+    angleOffset: 90
+    delaySeconds: 0.1
+  - offset: {x: 0, y: 0}
+    angleOffset: 135
+    delaySeconds: 0.15
+  - offset: {x: 0, y: 0}
+    angleOffset: 180
+    delaySeconds: 0.2
+  - offset: {x: 0, y: 0}
+    angleOffset: 215
+    delaySeconds: 0.25
+  - offset: {x: 0, y: 0}
+    angleOffset: 270
+    delaySeconds: 0.3
+  - offset: {x: 0, y: 0}
+    angleOffset: 315
+    delaySeconds: 0.35

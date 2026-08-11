@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c25f3161878900f488783bdae1221f24, type: 3}
+  m_Name: Death
+  m_EditorClassIdentifier: Assembly-CSharp::State
+  initializeActions:
+  - {fileID: 11400000, guid: 3dc6ab1d3ae2ee143ac7ed735f91398b, type: 2}
+  - {fileID: 11400000, guid: 1d9ba29011e617442972fd0f56efebe7, type: 2}
+  executeActions: []
+  endActions: []
+  transitions: []

@@ -5,8 +5,9 @@ public class PlayAnimationAction : StateAction
     public string animationName;
     public override void Act(StateController controller)
     {
-        if (controller.TryGetComponent<Animator>(out Animator
-        anim))
+        var anim = controller.GetComponentInChildren<Animator>();
+
+        if (anim)
         {
             AnimatorStateInfo stateInfo =
             anim.GetCurrentAnimatorStateInfo(0);

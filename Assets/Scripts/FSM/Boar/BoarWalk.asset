@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c25f3161878900f488783bdae1221f24, type: 3}
+  m_Name: BoarWalk
+  m_EditorClassIdentifier: Assembly-CSharp::State
+  initializeActions:
+  - {fileID: 11400000, guid: 9943bcd6df81ef546815495a98441325, type: 2}
+  - {fileID: 11400000, guid: 1f1dccc98fe76224d8cdb4c0bdaa9436, type: 2}
+  - {fileID: 11400000, guid: 20d59c2a361c8e449aec4622883cff87, type: 2}
+  executeActions: []
+  endActions: []
+  transitions:
+  - decision: {fileID: 11400000, guid: 0eef33a1c359a0c4497bf67d69ba5c5a, type: 2}
+    trueState: {fileID: 11400000, guid: 48b98d24c1c50fa4888afbdc3d32c9f0, type: 2}
+    falseState: {fileID: 11400000, guid: e3e3b98f7e4e13e41bb849ae55adf625, type: 2}
+  - decision: {fileID: 11400000, guid: 48e3b9525d50ca246883b869502514f8, type: 2}
+    trueState: {fileID: 11400000}
+    falseState: {fileID: 11400000, guid: e3e3b98f7e4e13e41bb849ae55adf625, type: 2}
+  - decision: {fileID: 11400000, guid: 67ece1a4f08531e4180813c0cddb8352, type: 2}
+    trueState: {fileID: 11400000}
+    falseState: {fileID: 11400000, guid: e3e3b98f7e4e13e41bb849ae55adf625, type: 2}

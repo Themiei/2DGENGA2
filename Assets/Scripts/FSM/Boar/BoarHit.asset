@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c25f3161878900f488783bdae1221f24, type: 3}
+  m_Name: BoarHit
+  m_EditorClassIdentifier: Assembly-CSharp::State
+  initializeActions:
+  - {fileID: 11400000, guid: b208f51c801598140ae9669f6394aa67, type: 2}
+  - {fileID: 11400000, guid: ef7e6574867ffca409995710d51bb79d, type: 2}
+  executeActions: []
+  endActions: []
+  transitions:
+  - decision: {fileID: 11400000, guid: ad423493984220345963468468569083, type: 2}
+    trueState: {fileID: 11400000, guid: e32190bd3e4304442b8b4142e4c3a243, type: 2}
+    falseState: {fileID: 11400000, guid: e3e3b98f7e4e13e41bb849ae55adf625, type: 2}

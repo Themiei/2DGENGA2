@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: StandingAttack3
   m_EditorClassIdentifier: Assembly-CSharp::AttackData
   attackName: YoumuAttack3Standing
-  clip: {fileID: 7400000, guid: 005a3de334b2c8d499ab85b4d328ea2c, type: 2}
+  clip: {fileID: 7400000, guid: 98a34e669245ba14eb83f835f281a82b, type: 2}
   cancelInto: []
+  motionInputs: {fileID: 0}
   damage: 20
   knockback: {x: 1, y: 0}
   hitstunDuration: 0
